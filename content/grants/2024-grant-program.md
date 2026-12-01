@@ -47,12 +47,23 @@ When putting together your proposal, please be prepared to provide the following
 - Award amount requested and justification (how you plan to apply the grant if awarded)
 - Description of relevant work and how it applies to your proposal (if any)
 - Up-to-date CV or résumé (maximum 3 pages per team member)
+- Name of your endorser (see below)
 
 {{% notice style="primary" title="Software licensing requirements" icon="circle-exclamation" %}}
 To ensure compatibility with existing TLA+ tooling, we _strongly_ recommend that any modification of an existing TLA+ tool developed as a part of your proposal be licensed under the same license as that tool, and any new software developed be licensed under an Apache 2.0, 2-Clause BSD, or MIT license.
 
 Preference will be given to proposals that follow this recommendation.
 {{% /notice %}}
+
+## Endorsement
+
+Every proposal needs one endorsement from an established member of the TLA+ community: someone with a sustained public record of talks, blog posts, mailing-list participation, commits, or a Foundation grant. Link that record in the application. The proposal stays private; send it only to your endorser.
+
+The endorser emails [grants@tlapl.us](mailto:grants@tlapl.us) from their own address. Forwarded mail does not count. The message uses this text:
+
+> I have read the proposal titled “…” from …. The work addresses a real TLA+ need. I am not a member of the project team. This is not a funding recommendation.
+
+Name the endorser on the application. The email must arrive by submission, be under six months old, and must not come from anyone named on the proposal. Otherwise the application is incomplete and will be returned without review.
 
 ## Application details
 
